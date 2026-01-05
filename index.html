@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopUp Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TopUp Center</h1>
+  <p>Game • Pulsa • Data • E-Wallet • Premium App</p>
+</header>
+
+<div class="container">
+  <div class="tabs">
+    <button class="tab active" onclick="openTab('game')">🎮 Game</button>
+    <button class="tab" onclick="openTab('pulsa')">📱 Pulsa/Data</button>
+    <button class="tab" onclick="openTab('ewallet')">💳 E-Wallet</button>
+    <button class="tab" onclick="openTab('premium')">⭐ Premium</button>
+  </div>
+
+  <form id="topupForm">
+    <div class="tab-content active" id="game">
+      <label>Game</label>
+      <select>
+        <option>Mobile Legends</option>
+        <option>Free Fire</option>
+        <option>PUBG Mobile</option>
+        <option>Genshin Impact</option>
+      </select>
+
+      <label>ID Game</label>
+      <input type="text" placeholder="Masukkan ID Game">
+    </div>
+
+    <div class="tab-content" id="pulsa">
+      <label>Provider</label>
+      <select>
+        <option>Telkomsel</option>
+        <option>Indosat</option>
+        <option>XL</option>
+        <option>Tri</option>
+      </select>
+
+      <label>Nomor HP</label>
+      <input type="number" placeholder="08xxxxxxxxxx">
+    </div>
+
+    <div class="tab-content" id="ewallet">
+      <label>E-Wallet</label>
+      <select>
+        <option>DANA</option>
+        <option>OVO</option>
+        <option>GoPay</option>
+        <option>ShopeePay</option>
+      </select>
+
+      <label>Nomor Akun</label>
+      <input type="number" placeholder="Masukkan nomor akun">
+    </div>
+
+    <div class="tab-content" id="premium">
+      <label>Aplikasi Premium</label>
+      <select>
+        <option>Spotify</option>
+        <option>Netflix</option>
+        <option>Canva</option>
+        <option>YouTube Premium</option>
+      </select>
+
+      <label>Email Akun</label>
+      <input type="email" placeholder="email@gmail.com">
+    </div>
+
+    <label>Nominal</label>
+    <select>
+      <option>Rp10.000</option>
+      <option>Rp25.000</option>
+      <option>Rp50.000</option>
+      <option>Rp100.000</option>
+    </select>
+
+    <button type="submit">Proses Transaksi</button>
+  </form>
+
+  <div class="result" id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
